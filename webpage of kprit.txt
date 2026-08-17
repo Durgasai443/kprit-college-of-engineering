@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KPRIT College of Engineering - College profile and student portfolio by K. Durga Saikumar">
+<title>KPRIT College of Engineering | K. Durga Saikumar</title>
+<style>
+:root{
+  --navy:#102a43;
+  --blue:#1769aa;
+  --sky:#eaf4ff;
+  --white:#fff;
+  --ink:#172b4d;
+  --muted:#627d98;
+  --line:#d9e7f3;
+  --gold:#f4b942;
+  --shadow:0 12px 35px rgba(16,42,67,.10);
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+  margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);
+  background:#f6faff;line-height:1.65;
+}
+nav{
+  position:sticky;top:0;z-index:10;background:rgba(16,42,67,.96);
+  padding:12px 6%;display:flex;justify-content:space-between;align-items:center;
+}
+.brand{color:#fff;font-weight:800;letter-spacing:.5px}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#9ed5ff}
+.hero{
+  min-height:500px;padding:75px 7%;display:flex;align-items:center;
+  background:linear-gradient(120deg,#eaf4ff,#ffffff);
+}
+.hero-content{max-width:720px}
+.hero-photo{
+  width:min(440px,42vw); margin-left:45px; background:#fff; padding:10px;
+  border-radius:18px; box-shadow:0 18px 45px rgba(16,42,67,.16);
+  border:1px solid var(--line)
+}
+.hero-photo img{width:100%;height:320px;object-fit:cover;border-radius:12px;display:block}
+.photo-label{padding:9px 5px 3px;text-align:center;font-size:13px;font-weight:700;color:var(--navy)}
+
+.badge{
+  display:inline-block;background:#d8ecff;color:var(--blue);padding:7px 13px;
+  border-radius:999px;font-weight:700;font-size:13px;
+}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:18px 0 12px;color:var(--navy)}
+.hero p{font-size:18px;color:var(--muted);max-width:680px}
+.cta{
+  display:inline-block;margin-top:18px;padding:12px 20px;border-radius:8px;
+  background:var(--blue);color:#fff;text-decoration:none;font-weight:700;margin-right:8px
+}
+.cta.secondary{background:#fff;color:var(--blue);border:1px solid #a9cce9}
+.container{width:min(1120px,90%);margin:auto}
+section{padding:70px 0}
+.section-title{text-align:center;margin-bottom:38px}
+.section-title h2{font-size:34px;margin:0;color:var(--navy)}
+.section-title p{color:var(--muted);max-width:700px;margin:8px auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;
+  box-shadow:var(--shadow)
+}
+.card h3{margin-top:0;color:var(--blue)}
+.stat{
+  text-align:center;background:linear-gradient(145deg,#fff,#edf7ff);
+  border:1px solid var(--line);padding:25px;border-radius:15px
+}
+.stat strong{display:block;font-size:32px;color:var(--blue)}
+.stat span{color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.gallery{display:grid;grid-template-columns:2fr 1fr;gap:15px}
+.gallery img{width:100%;height:240px;object-fit:cover;border-radius:15px;border:1px solid var(--line)}
+.gallery img:first-child{height:495px;grid-row:span 2}
+.caption{font-size:12px;color:var(--muted);margin-top:8px}
+ul{padding-left:20px}
+li{margin:8px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+th,td{border:1px solid var(--line);padding:14px;text-align:left}
+th{background:var(--navy);color:#fff}
+tr:nth-child(even){background:#f7fbff}
+.review{position:relative}
+.stars{color:#d79500;font-size:20px;letter-spacing:2px}
+.review small{color:var(--muted)}
+.notice{
+  background:#fff7e6;border-left:5px solid var(--gold);padding:16px 18px;
+  border-radius:8px;color:#5f4b1f
+}
+form{background:#fff;padding:28px;border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--line)}
+label{font-weight:700;margin-top:8px}
+input,select,textarea{
+  width:100%;padding:12px;border:1px solid #b8cbe0;border-radius:8px;
+  margin-top:5px;font:inherit
+}
+button{
+  margin-top:18px;background:var(--blue);color:#fff;border:0;padding:12px 22px;
+  border-radius:8px;font-weight:700;cursor:pointer
+}
+footer{background:var(--navy);color:#dcecff;padding:35px 0}
+footer a{color:#9ed5ff}
+@media(max-width:800px){
+  nav{display:block;text-align:center}.brand{margin-bottom:8px}nav a{margin:0 7px}
+  .grid,.two{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}
+  .hero-photo{width:100%;margin:30px 0 0}.hero{flex-direction:column;align-items:flex-start}
+
+  .gallery img:first-child{height:260px;grid-row:auto}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">KPRIT • COLLEGE PROFILE</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#campus">Campus</a>
+    <a href="#courses">Courses</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#students">Students</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <span class="badge">WDP ASSIGNMENT • STUDENT PORTFOLIO</span>
+    <h1>K. Durga Saikumar</h1>
+    <p><strong>Computer Science Engineering – Artificial Intelligence & Machine Learning</strong></p>
+    <p>A professional student webpage introducing KPRIT College of Engineering, its campus, academic programs, facilities, placement support and publicly available student-review highlights.</p>
+    <a class="cta" href="#about">Explore College</a>
+    <a class="cta secondary" href="#contact">Student Form</a>
+  </div>
+  <div class="hero-photo">
+    <img src="https://kpritcoe.in/wp-content/uploads/2025/05/kprit-coe-college-scaled-e1747653340629.webp" alt="KPRIT College of Engineering entrance">
+    <div class="photo-label">KPRIT College of Engineering • Campus</div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+<div class="section-title">
+<h2>About KPRIT College of Engineering</h2>
+<p>KPRITCOE presents itself as an autonomous engineering institution in Hyderabad, affiliated with Osmania University and approved by AICTE.</p>
+</div>
+<div class="two">
+<div>
+<p>KPRIT College of Engineering (KPRITCOE) states that it was established in <strong>2010</strong>. The college describes its campus as a 22-acre environment with ICT-enabled classrooms, laboratories, workshops and modern teaching infrastructure.</p>
+<p>The institution's stated focus is on quality technical education, innovation, skill development and practical exploration. Its campus information also highlights a green, relatively quiet environment with emphasis on placements and student engagement.</p>
+<p>The official college information lists <strong>Survey No. 1140, Ghanpur, Ghatkesar, Hyderabad, Telangana – 500088</strong>.</p>
+</div>
+<div class="grid" style="grid-template-columns:1fr 1fr">
+<div class="stat"><strong>22</strong><span>Acres campus</span></div>
+<div class="stat"><strong>2010</strong><span>Established</span></div>
+<div class="stat"><strong>120</strong><span>CSE-AIML intake listed</span></div>
+<div class="stat"><strong>AICTE</strong><span>Approval</span></div>
+</div>
+</div>
+</section>
+
+<section id="courses" style="background:#eef7ff">
+<div class="section-title">
+<h2>Academic Programs</h2>
+<p>Programs listed on the current KPRITCOE course page.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>Computer Science & Engineering</h3><p>Focuses on programming, algorithms, databases, operating systems, software development and computing foundations.</p><strong>Listed intake: 120</strong></div>
+<div class="card"><h3>CSE – AI & Machine Learning</h3><p>Combines computer science with artificial intelligence, machine learning, data-driven methods and intelligent systems.</p><strong>Listed intake: 120</strong></div>
+<div class="card"><h3>Master of Business Administration</h3><p>A postgraduate management program listed by KPRITCOE for students interested in business and leadership.</p><strong>Listed intake: 20</strong></div>
+</div>
+</section>
+
+<section id="campus">
+<div class="section-title">
+<h2>Campus & Infrastructure</h2>
+<p>A visual overview using publicly available KPRIT campus photographs.</p>
+</div>
+<div class="gallery">
+<img src="https://media.collegedekho.com/media/img/institute/crawled_images/College_Building_2.jpg" alt="KPRIT campus building">
+<img src="https://image-static.collegedunia.com/public/reviewPhotos/574713/IMG-20240201-WA0007.jpg" alt="KPRIT students and faculty">
+<img src="https://media.collegedekho.com/media/img/institute/crawled_images/College_Building_2.jpg" alt="KPRIT campus">
+</div>
+<p class="caption">Main KPRIT-COE entrance photo: official KPRIT College of Engineering website. Additional images sourced from Collegedunia and CollegeDekho public review/information databases.</p>
+
+<div class="grid" style="margin-top:28px">
+<div class="card"><h3>Smart Learning</h3><p>ICT-enabled classrooms, seminar halls, modern laboratories and a computer centre are highlighted by the institution.</p></div>
+<div class="card"><h3>Library & Labs</h3><p>The college highlights a library, laboratories, workshops and facilities intended to support academic and practical learning.</p></div>
+<div class="card"><h3>Campus Life</h3><p>Sports, gymnasium, student activities, events, transport and hostel facilities are included in the college's campus-life information.</p></div>
+</div>
+</section>
+
+<section>
+<div class="section-title">
+<h2>Student Opportunities</h2>
+<p>Academic learning is supported by activities intended to build practical and professional skills.</p>
+</div>
+<div class="grid">
+<div class="card"><h3>Training & Placements</h3><p>The placement cell describes technical seminars, workshops, corporate-expectation sessions, industry interactions and career counselling.</p></div>
+<div class="card"><h3>Innovation & Events</h3><p>The college website highlights technical events, student activities, entrepreneurship initiatives and co-curricular programs.</p></div>
+<div class="card"><h3>Student Support</h3><p>Campus information includes anti-ragging support, grievance/feedback mechanisms, student clubs and other student-service facilities.</p></div>
+</div>
+</section>
+
+<section id="reviews" style="background:#eef7ff">
+<div class="section-title">
+<h2>Student Review Snapshot</h2>
+<p>These are review-platform summaries, not reviews written by this website.</p>
+</div>
+<div class="notice"><strong>Important:</strong> Ratings and opinions can change over time. The figures below are a snapshot from publicly available review pages and should not be presented as an official college rating.</div>
+<div class="grid" style="margin-top:24px">
+<div class="card review">
+<div class="stars">★★★★☆</div>
+<h3>3.6 / 5</h3>
+<p><strong>82 verified reviews</strong> are shown on CollegeDunia for the KPRIT listing.</p>
+<small>Academic 3.6 • Faculty 3.9 • Infrastructure 3.8 • Placement 3.5</small>
+</div>
+<div class="card review">
+<div class="stars">★★★★½</div>
+<h3>4.5 / 5</h3>
+<p>GetMyUni currently shows <strong>4.5/5 from 2 verified reviews</strong> for its KPRIT listing.</p>
+<small>Placements 4.8 • Fees 4.8 • Academics 4.3 • Infrastructure/Hostel 4.5</small>
+</div>
+<div class="card review">
+<div class="stars">✓</div>
+<h3>Common positives</h3>
+<p>Recent public reviews mention approachable faculty, campus environment, infrastructure, labs, library, sports/workshops and industrial visits.</p>
+<small>Some reviews also mention concerns about restrictions, food/canteen and other campus-experience issues.</small>
+</div>
+</div>
+</section>
+
+<section id="students">
+<div class="section-title">
+<h2>Student Details</h2>
+<p>Class/student information included for the WDP assignment.</p>
+</div>
+<table>
+<tr><th>S.No.</th><th>Student Name</th><th>Course</th><th>Role</th><th>Interest</th></tr>
+<tr><td>1</td><td>Chary</td><td>CSE – AIML</td><td>Student</td><td>Artificial Intelligence</td></tr>
+<tr><td>2</td><td>Ravi</td><td>CSE – AIML</td><td>Student</td><td>Web Development</td></tr>
+<tr><td>3</td><td>Madhu</td><td>CSE – AIML</td><td>Student</td><td>Machine Learning</td></tr>
+<tr><td>4</td><td>Prakash</td><td>CSE – AIML</td><td>Student</td><td>Programming</td></tr>
+<tr><td>5</td><td>K. Durga Saikumar</td><td>CSE – AIML</td><td>Student</td><td>Web Development & AI/ML</td></tr>
+</table>
+</section>
+
+<section id="contact">
+<div class="section-title">
+<h2>Student Information Form</h2>
+<p>Example form demonstrating multiple HTML input types.</p>
+</div>
+<form onsubmit="event.preventDefault(); alert('Form submitted successfully for this assignment demo!');">
+<label for="name">Name</label>
+<input type="text" id="name" placeholder="Enter your name" required>
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob">
+<label for="email">Email</label>
+<input type="email" id="email" placeholder="example@email.com">
+<label for="course">Course</label>
+<select id="course"><option>CSE – AIML</option><option>CSE</option><option>MBA</option></select>
+<label for="message">Message</label>
+<textarea id="message" rows="4" placeholder="Write something about yourself..."></textarea>
+<button type="submit">Submit Form</button>
+</form>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<h3>KPRIT College of Engineering • WDP Assignment</h3>
+<p><strong>Prepared by:</strong> K. Durga Saikumar | CSE – AIML</p>
+<p><strong>College website:</strong> <a href="https://kpritcoe.in/" target="_blank">kpritcoe.in</a></p>
+<p><strong>Sources:</strong> Official KPRITCOE website; CollegeDunia review page; GetMyUni review/information pages; CollegeDekho campus image. This page is an academic project and is not an official KPRIT College of Engineering webpage.</p>
+</div>
+</footer>
+</body>
+</html>
